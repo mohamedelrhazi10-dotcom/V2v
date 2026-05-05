@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+pillow
+paho-mqtt
+uvicorn
+opencv-python-headless
+fastapi
+
